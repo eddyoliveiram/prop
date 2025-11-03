@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(node:*)",
+      "Bash(del \"c:\\Users\\THINKPAD P52\\Desktop\\trader-path-sim\\test-random.js\")",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nfeat: Implementar melhorias no simulador de trading\n\n- Remover Fase 2 (agora só Desafio → Financiada)\n- Ajustar valores padrão (Desafio: $196, Repasse: $997)\n- Implementar cálculo dinâmico de risco baseado em R\n- Corrigir lógica de aleatoriedade (50/50 balanceado)\n- Adicionar histórico sempre visível\n- Melhorar UI/UX da imagem em modal\n- Remover cards superiores desnecessários\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(npm run dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
